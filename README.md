@@ -28,7 +28,8 @@ Programmer with 15+ years of experience building scalable web applications.
 
 ### About Me
 
-- Spec driven development enthusiast
-- Currently focused on learning about AI assisted development with a focus on spec driven development
-- Focused on building maintainable, well-architected solutions
+- Currently exploring: LazyVim, iTerm2, Omakub
+- Focused on AI assisted development with spec driven development
+- Committed to building maintainable, well-architected solutions
+- Always learning and improving my toolset
 
