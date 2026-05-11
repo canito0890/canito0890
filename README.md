@@ -2,7 +2,7 @@
 
 Programmer with 15+ years of experience building scalable web applications.
 
-### Tech Stack
+### Recent Tech Stack
 
 ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat&logo=ruby&logoColor=white)
 ![Rails](https://img.shields.io/badge/Rails-CC0000?style=flat&logo=ruby-on-rails&logoColor=white)
@@ -19,8 +19,9 @@ Programmer with 15+ years of experience building scalable web applications.
 ### Past Focus
 
 - Ruby on Rails + Asterisk for voice applications
+- Agency development projects with multiple tech stacks
 
-### AI Assisted Development
+### Testing AI Assisted Development
 
 ![Kiro](https://img.shields.io/badge/Kiro-FF6C37?style=flat&logo=ai&logoColor=white)
 ![OpenCode](https://img.shields.io/badge/OpenCode-7C3AED?style=flat&logo=ai&logoColor=white)
@@ -29,7 +30,7 @@ Programmer with 15+ years of experience building scalable web applications.
 ### About Me
 
 - Currently exploring: LazyVim, iTerm2, Omakub
-- Focused on AI assisted development with spec driven development
+- Testing AI assisted development with spec driven development
 - Committed to building maintainable, well-architected solutions
 - Always learning and improving my toolset
 
